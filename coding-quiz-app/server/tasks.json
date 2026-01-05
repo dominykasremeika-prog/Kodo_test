@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1",
+    "title": "Hello World in Python",
+    "language": "python",
+    "description": "Complete the code to print 'Hello, World!' to the console.",
+    "starterCode": "def say_hello():\n    # Write your code here\n    pass\n\nif __name__ == '__main__':\n    say_hello()",
+    "solutionPart": "print('Hello, World!')",
+    "testCode": "import sys\nfrom io import StringIO\n\n# Capture stdout\nold_stdout = sys.stdout\nsys.stdout = mystdout = StringIO()\n\nsay_hello()\n\n# Restore stdout\nsys.stdout = old_stdout\n\noutput = mystdout.getvalue().strip()\nif output == 'Hello, World!':\n    print('Correct')\nelse:\n    print(f'Incorrect. Expected Hello, World!, got {output}')"
+  },
+  {
+    "id": "2",
+    "title": "Sum of Two Numbers (C++)",
+    "language": "cpp",
+    "description": "Complete the function to return the sum of two integers.",
+    "starterCode": "#include <iostream>\n\nint sum(int a, int b) {\n    // Write your code here\n    return 0;\n}\n\nint main() {\n    if (sum(2, 3) == 5 && sum(-1, 1) == 0) {\n        std::cout << \"Correct\" << std::endl;\n    } else {\n        std::cout << \"Incorrect\" << std::endl;\n    }\n    return 0;\n}",
+    "solutionPart": "return a + b;"
+  }
+]

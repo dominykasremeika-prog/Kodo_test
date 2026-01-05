@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "title": "Sveikas Pasauli (Python)",
+    "language": "python",
+    "description": "Užbaikite kodą, kad konsolėje būtų atspausdinta 'Hello, World!'.",
+    "starterCode": "def say_hello():\n    # Rašykite savo kodą čia\n    pass\n\nif __name__ == '__main__':\n    say_hello()",
+    "solutionPart": "print('Hello, World!')",
+    "testCode": "import sys\nfrom io import StringIO\n\n# Capture stdout\nold_stdout = sys.stdout\nsys.stdout = mystdout = StringIO()\n\ntry:\n    say_hello()\nexcept Exception as e:\n    sys.stdout = old_stdout\n    print(e)\n    sys.exit(1)\n\n# Restore stdout\nsys.stdout = old_stdout\n\noutput = mystdout.getvalue().strip()\nif output == 'Hello, World!':\n    print('Teisingai')\nelse:\n    print(f'Neteisingai. Tikėtasi Hello, World!, gauta {output}')\n    sys.exit(1)"
+  },
+  {
+    "id": "2",
+    "title": "Dviejų skaičių suma (C++)",
+    "language": "cpp",
+    "description": "Parašykite funkciją, kuri grąžina dviejų sveikųjų skaičių sumą.",
+    "starterCode": "#include <iostream>\n\nint sum(int a, int b) {\n    // Rašykite savo kodą čia\n    return 0;\n}\n\nint main() {\n    if (sum(2, 3) == 5 && sum(-1, 1) == 0) {\n        std::cout << \"Teisingai\" << std::endl;\n    } else {\n        std::cout << \"Neteisingai\" << std::endl;\n        return 1;\n    }\n    return 0;\n}",
+    "solutionPart": "return a + b;"
+  },
+  {
+    "id": "3",
+    "title": "Teksto apvertimas (Python)",
+    "language": "python",
+    "description": "Parašykite funkciją, kuri priima tekstą ir grąžina jį apverstą.",
+    "starterCode": "def reverse_string(s):\n    # Rašykite savo kodą čia\n    return s\n\nif __name__ == '__main__':\n    # Testavimas vyksta fone\n    pass",
+    "testCode": "try:\n    if reverse_string('labas') == 'sabal' and reverse_string('python') == 'nohtyp':\n        print('Teisingai')\n    else:\n        print('Neteisingai')\n        sys.exit(1)\nexcept Exception as e:\n    print(e)\n    sys.exit(1)"
+  },
+  {
+    "id": "4",
+    "title": "Faktorialas (C++)",
+    "language": "cpp",
+    "description": "Parašykite funkciją, kuri apskaičiuoja skaičiaus n faktorialą.",
+    "starterCode": "#include <iostream>\n\nint factorial(int n) {\n    // Rašykite savo kodą čia\n    return 1;\n}\n\nint main() {\n    if (factorial(5) == 120 && factorial(0) == 1) {\n        std::cout << \"Teisingai\" << std::endl;\n    } else {\n        std::cout << \"Neteisingai\" << std::endl;\n        return 1;\n    }\n    return 0;\n}",
+    "solutionPart": "if (n <= 1) return 1; return n * factorial(n - 1);"
+  },
+  {
+    "id": "5",
+    "title": "Lyginis ar nelyginis (Python)",
+    "language": "python",
+    "description": "Parašykite funkciją is_even(n), kuri grąžina True, jei skaičius lyginis, ir False, jei nelyginis.",
+    "starterCode": "def is_even(n):\n    # Rašykite savo kodą čia\n    pass",
+    "testCode": "try:\n    if is_even(4) is True and is_even(7) is False:\n        print('Teisingai')\n    else:\n        print('Neteisingai')\n        sys.exit(1)\nexcept Exception as e:\n    print(e)\n    sys.exit(1)"
+  }
+]
